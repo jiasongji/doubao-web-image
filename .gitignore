@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+debug-*.png
+debug-*.html
+generated-*.png
+generated-*.png.tmp
+.DS_Store
+*.swp
+*.swo
+.env

@@ -1,0 +1,27 @@
+{
+  "name": "doubao-web-image",
+  "version": "2.0.0",
+  "description": "豆包 Web 端自动化生图工具 (OpenClaw Skill)",
+  "main": "src/index.ts",
+  "bin": {
+    "doubao-image": "src/index.ts"
+  },
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["doubao", "playwright", "image-generation", "openclaw-skill"],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": { "node": ">=18.0.0" },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
